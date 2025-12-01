@@ -13,7 +13,7 @@ h1, h2{
   font-variant: small-caps;
 }
 
-.kepek{
+#kepek{
   width: 333px;
   margin-left: 25px;
   margin-bottom: 25px;
@@ -22,6 +22,7 @@ h1, h2{
   -ms-transform: rotate(3deg); /* IE 9 */
   -webkit-transform: rotate(3deg); /* Chrome, Safari, Opera */
   transform: rotate(3deg);
+  float: right;
 }
 
 #urlap{
