@@ -39,3 +39,14 @@ h1, h2{
   border: solid black 3px;
   border-radius: 10px;
 }
+
+.menu{
+  text-align: center;
+  background-color: lightgray;
+  border: solid black 10;
+  border-radius: 10px;
+}
+
+.kereso{
+  border-radius: 10px;
+}
