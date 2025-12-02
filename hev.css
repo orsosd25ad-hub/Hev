@@ -47,6 +47,9 @@ h1, h2{
   border-radius: 10px;
 }
 
+.menu:hover{
+  background-color: darkgray;
+}
 .kereso{
   border-radius: 10px;
 }
